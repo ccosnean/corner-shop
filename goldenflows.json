@@ -1,0 +1,18 @@
+{
+  "project": "corner-shop",
+  "title": "Corner Shop",
+  "record": "flutter test --tags flow",
+  "setup": "flutter pub get",
+  "screens": [
+    "lib/*"
+  ],
+  "guarded": [
+    "test/support/*",
+    "test/flutter_test_config.dart",
+    "dart_test.yaml",
+    "pubspec.yaml",
+    "pubspec.lock"
+  ],
+  "url": "https://github.com/ccosnean/corner-shop",
+  "site": "https://goldenflows.web.app/demo/"
+}
