@@ -33,6 +33,7 @@ class ProductScreen extends StatelessWidget {
               const SizedBox(height: 4),
               Text(product.name, style: text.headlineSmall),
               Text(price(product.cents), style: text.titleLarge),
+              Text(product.description, style: text.bodyLarge),
               const Spacer(),
               FilledButton.icon(
                 onPressed: added ? null : () => shop.add(product),
