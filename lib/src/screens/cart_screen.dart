@@ -70,7 +70,7 @@ class _CartScreenState extends State<CartScreen> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             spacing: 16,
             children: [
-              if (_error != null) const _Declined('Something went wrong.'),
+              if (_error case final String error) _Declined(error),
               if (_paid)
                 Text('Thank you! Your order is on its way.', style: theme.textTheme.titleLarge)
               else if (shop.cart.isEmpty)
