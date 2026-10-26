@@ -97,7 +97,7 @@ class _CartScreenState extends State<CartScreen> {
                   onPressed: _busy ? null : () => _pay(shop),
                   child: Text('Pay ${price(shop.total)}'),
                 ),
-                if (false)
+                if (shop.payLater)
                   OutlinedButton(
                     onPressed: _busy ? null : () => _pay(shop),
                     child: const Text('Pay in 30 days'),
