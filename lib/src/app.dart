@@ -42,7 +42,7 @@ class _ShopAppState extends State<ShopApp> {
 }
 
 ThemeData _theme(Brightness brightness) => ThemeData(
-  colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF3355CC), brightness: brightness),
+  colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1F6F54), brightness: brightness),
   appBarTheme: const AppBarTheme(centerTitle: false),
   filledButtonTheme: FilledButtonThemeData(
     style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
