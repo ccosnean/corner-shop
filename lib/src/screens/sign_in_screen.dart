@@ -74,7 +74,7 @@ class _SignInScreenState extends State<SignInScreen> {
               ),
               Text(
                 _codeSent
-                    ? 'Enter the code.'
+                    ? 'We sent a $_codeLength digit code to ${_email.text}.'
                     : 'Sign in with your email. There is no password to remember.',
                 style: theme.textTheme.bodyLarge,
               ),
