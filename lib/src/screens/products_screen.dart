@@ -31,7 +31,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Today in the shop'), actions: const [CartButton()]),
+    appBar: AppBar(title: const Text('Fresh today'), actions: const [CartButton()]),
     body: FutureBuilder(
       future: _products,
       builder: (context, snapshot) {
