@@ -86,6 +86,12 @@ class _CartScreenState extends State<CartScreen> {
                 const Divider(),
                 Row(
                   children: [
+                    Expanded(child: Text('Delivery', style: theme.textTheme.bodyLarge)),
+                    Text('Free', style: theme.textTheme.bodyLarge),
+                  ],
+                ),
+                Row(
+                  children: [
                     Expanded(child: Text('Total', style: theme.textTheme.titleMedium)),
                     Text(price(shop.total), style: theme.textTheme.titleMedium),
                   ],
